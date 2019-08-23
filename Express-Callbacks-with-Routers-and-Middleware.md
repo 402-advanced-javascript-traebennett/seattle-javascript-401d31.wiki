@@ -1,0 +1,3 @@
+express.Router([options]) This is how you would create a new router object.The options paramteter that you create will set its behavior with that router, basically telling it how to act. You can add middleware and HTTP method routes (such as get, put, post, and so on) to router just like an application.
+
+express.urlencoded([options]): This is a built-in middleware function in Express. It parses incoming requests with urlencoded stuff. It returns middleware that only parses urlencoded bodies and only looks at requests where the type of the content  header matches the type option. This is a more in depth way to set up your routers, allowing for more specific actions and DRYing up your code at the same time.
