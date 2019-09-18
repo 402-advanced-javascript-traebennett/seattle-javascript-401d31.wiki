@@ -1,0 +1,3 @@
+While resources on developing withcreate-react-app are widely available, good resources on how to deploy these apps to production are somewhat lacking. The create-react-app docs provide many suggestions on how to do this, but the basic tutorials on how to do this for AWS are bare bones and mostly involve manually uploading assets to S3 via the AWS console.
+
+I recently spent a lot of time playing around with learning AWS and CloudFormation, and I was interested in building a continuous integration pipeline for a create-react-app starter app using AWS. In this post I will go over the pipeline I came up with and once we are done, all you need to do to get your changes deployed to production is commit your code and push it to your Github repo.
